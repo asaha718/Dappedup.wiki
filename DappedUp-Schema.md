@@ -53,7 +53,7 @@
 |-----------------|---------------|-----------------------|
 | `id`            | integer       | not null, primary key |
 | `name`          | string        | not null, indexed, unique     |
-| `industry`      | integer       | not null              |
+| `industry`      | string        | not null              |
 | `created_at`    | datetime      | not null              |
 | `updated_at`    | datetime      | not null              |
 * index on `name, unique: true`
@@ -64,7 +64,7 @@
 |-----------------|---------------|-----------------------|
 | `id`            | integer       | not null, primary key |
 | `title`         | string        | not null, indexed     |
-| `description`   | integer       | not null              |
+| `description`   | string        | not null              |
 | `location`      | string        | not null              |
 | `hiring_status` | boolean       | not null              |
 | `company_id`    | integer       | not null, foreign key |
