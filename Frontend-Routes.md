@@ -10,5 +10,5 @@
   * Users feed 
 * /company/:company_id
   * Company profile 
-* /company/:job_id
+* /company/:company_id/:job_id
    * Job info page 
