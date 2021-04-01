@@ -1,14 +1,14 @@
 * /
-  *Sign in home page 
+   * Sign in home page 
 * /login
-  * Sign in form 
+   * Sign in form 
 * /signup
-  *Sign up form   
+   * Sign up form   
 * /user/:user_id
-  *User Profile
+  * User Profile
 * /feed
-  *Users feed 
+  * Users feed 
 * /company/:company_id
-  *Company profile 
+  * Company profile 
 * /company/:job_id
-   *Job info page 
+   * Job info page 
