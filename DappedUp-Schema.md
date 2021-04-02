@@ -14,7 +14,7 @@
 | **Column Name** | **Data Type** | **Details**                    |
 |-----------------|---------------|--------------------------------|
 | `id`            | integer       | not null, primary key          |
-| `body`          | string        | not null                       |
+| `body`          | text          | not null                       |
 | `author_id`     | integer       | not null, indexed, foreign key |
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
@@ -39,7 +39,7 @@
 | **Column Name** | **Data Type** | **Details**                    |
 |-----------------|---------------|--------------------------------|
 | `id`            | integer       | not null, primary key          |
-| `requester_id`  | string        | not null, indexed, foreign key |
+| `requester_id`  | integer       | not null, indexed, foreign key |
 | `requestee_id`  | integer       | not null, indexed, foreign key |
 | `status`        | boolean       | not null                       |
 | `created_at`    | datetime      | not null                       |
