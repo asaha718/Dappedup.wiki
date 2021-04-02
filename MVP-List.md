@@ -18,5 +18,5 @@ Dapped Up, a LinkedIn clone, is a social media application that allows users to 
 ## 6. Job Feed(4/12/21 2 days)
 * Users will be able to see job postings with desired skills and experience. 
 * Users can apply to jobs with a click of a button. 
-##7. Production README (4/13/21)
+## 7. Production README (4/13/21)
 
