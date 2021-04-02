@@ -1,4 +1,4 @@
-## users
+## `users`
 | **Column Name**   | **Data Type** | **Details**                 |
 |-------------------|---------------|-----------------------------|
 | `id`              | integer       | not null, primary key       |
@@ -10,7 +10,7 @@
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
-## posts
+## `posts`
 | **Column Name** | **Data Type** | **Details**                    |
 |-----------------|---------------|--------------------------------|
 | `id`            | integer       | not null, primary key          |
@@ -21,7 +21,7 @@
 * index on `author_id, unique: true`
 * `author_id` references `users`
 
-## comments
+## `comments`
 
 | **Column Name** | **Data Type** | **Details**                    |
 |-----------------|---------------|--------------------------------|
@@ -34,7 +34,7 @@
 * index on `author_id`
 * `post_id` references `posts`
 
-## connections
+## `connections`
 
 | **Column Name** | **Data Type** | **Details**                    |
 |-----------------|---------------|--------------------------------|
@@ -47,7 +47,7 @@
 * index on `requester_id and requestee_id`
 * `requester_id and requestee_id` references `users`
 
-## companies
+## `companies`
 
 | **Column Name** | **Data Type** | **Details**           |
 |-----------------|---------------|-----------------------|
@@ -58,7 +58,7 @@
 | `updated_at`    | datetime      | not null              |
 * index on `name, unique: true`
 
-## jobs
+## `jobs`
 
 | **Column Name** | **Data Type** | **Details**           |
 |-----------------|---------------|-----------------------|
