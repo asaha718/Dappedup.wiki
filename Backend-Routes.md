@@ -10,13 +10,13 @@
 * `DELETE /api/session` - log out
 
 ### `posts`
-POST /api/posts - creates a post
-PATCH /api/posts/:id - edit a post
-DELETE /api/posts/:id - remove a post
+* `POST /api/posts` - creates a post
+* `PATCH /api/posts/:id` - edit a post
+* `DELETE /api/posts/:id` - remove a post
 
 ### `comments`
-POST /api/comments - creates a comment
-PATCH /api/comments/:id - edit a comment
+* `POST /api/comments` - creates a comment
+* `PATCH /api/comments/:id` - edit a comment
 
 ### `companies`
 * `GET /api/companies` -returns multiple companies
