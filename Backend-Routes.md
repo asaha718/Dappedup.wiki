@@ -18,6 +18,10 @@
 * `POST /api/comments` - creates a comment
 * `PATCH /api/comments/:id` - edit a comment
 
+### `jobs`
+* `GET /api/jobs` -returns multiple jobs associated with a company
+* `GET /api/jobs/:id` - returns job post and associated information. Includes apply button to form. 
+
 ### `companies`
-* `GET /api/companies` -returns multiple companies
-* `GET /api/companies/:id` - returns company and associated information. Includes job positions that are hiring
+* `GET /api/companies/:id` - returns company page.
+
