@@ -5,6 +5,9 @@
 | `email`           | string        | not null, unique, indexed   |
 | `password_digest` | string        | not null                    |
 | `session_token`   | string        | not null, unique, indexed   |
+| `bio`             | text          | not null                    |
+| `location`        | string        | not null                    |
+| `job title`       | string        | not null                    |
 | `created_at`      | datetime      | not null                    |
 | `updated_at`      | datetime      | not null                    |
 * index on `email, unique: true`
