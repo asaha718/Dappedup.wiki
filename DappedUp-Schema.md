@@ -67,7 +67,7 @@
 |-----------------|---------------|-----------------------|
 | `id`            | integer       | not null, primary key |
 | `title`         | string        | not null, indexed     |
-| `description`   | string        | not null              |
+| `description`   | text          | not null              |
 | `location`      | string        | not null              |
 | `hiring_status` | boolean       | not null              |
 | `company_id`    | integer       | not null, foreign key |
