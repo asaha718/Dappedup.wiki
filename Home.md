@@ -1,7 +1,7 @@
 Welcome to the Dappedup wiki!
 
 # DappedUp Design Docs
-Dapped Up Live Link 
+[DappedUp Live Link ](https://dappedup.herokuapp.com/#/) 
 
 * [MVP List](https://github.com/asaha718/Dappedup/wiki/MVP-List)
 * [DappedUp Schema](https://github.com/asaha718/Dappedup/wiki/DappedUp-Schema)
