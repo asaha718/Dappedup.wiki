@@ -5,6 +5,7 @@
 | `email`           | string        | not null, unique, indexed   |
 | `password_digest` | string        | not null                    |
 | `session_token`   | string        | not null, unique, indexed   |
+| `full_name`       | string        | not null                    |
 | `bio`             | text          | not null                    |
 | `location`        | string        | not null                    |
 | `job title`       | string        | not null                    |
