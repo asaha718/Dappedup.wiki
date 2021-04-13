@@ -5,13 +5,13 @@ Dapped Up, a LinkedIn clone, is a social media application that allows users to 
 * Users can sign up, sign in, and logout
 * Users can use a demo login to try the site
 * Limit users interaction if not logged in. 
-## 3. Posts (CRUD feature) (4/7/2021, 2 days)
+## 3. Profiles(4/7/21 2 days)
+* Users will have a unique profile with information on skills and experiences. 
+* Can add, update or delete skills, experiences(companies), education  
+## 4. Posts (CRUD feature) (4/9/2021, 2 days)
 * Users can create, read, update and delete posts when logged in. 
 * See posts from people they are connected with. 
 * Comment on posts. Includes editing and deleting comments.  
-## 4. Profiles(4/9/21 2 days)
-* Users will have a unique profile with information on skills and experiences. 
-* Can add, update or delete skills, experiences(companies), education  
 ## 5. Connections(4/11/21 1 day)
 * Users can connect with each other and be displayed on a Network page
 * Users can disconnect with each other. 
