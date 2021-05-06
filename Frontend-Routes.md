@@ -3,9 +3,11 @@
 * `/login`
    * Sign in form 
 * `/signup`
-   * Sign up form   
+   * Sign up form
+* `/user/profile`
+  * User own profile   
 * `/user/:userId`
-  * User Profile
+  * User Profile from other account
 * `/feed`
   * Users feed 
 * `/company/:companyId`
